@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MyBlog — Stories & Ideas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">MyBlog</a>
+      <nav class="main-nav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Categories</a>
+        <a href="#">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <input id="search" class="search" type="search" placeholder="Search posts..." aria-label="Search posts">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="menu-btn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Stories that shape ideas</h1>
+          <p>Thoughtful articles, tutorials, and essays about design, code, and life. Read, learn, and share.</p>
+          <a href="#posts" class="btn">Explore posts</a>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?w=900&q=80&auto=format&fit=crop" alt="Featured article">
+          <div class="hero-card-meta">
+            <span class="tag">Featured</span>
+            <h3>Designing for calm: tips for calmer UI</h3>
+            <p>From spacing to micro-interactions—how to make your product breathe.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container layout">
+      <section id="posts" class="posts">
+        <h2 class="section-title">Latest posts</h2>
+        <div class="posts-grid" id="postsGrid">
+          <!-- Post cards -->
+          <article class="post-card" data-title="Designing for calm" data-tags="design,ui">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=60&auto=format&fit=crop" alt="Design post">
+            <div class="post-body">
+              <h3>Designing for calm</h3>
+              <p class="excerpt">Learn simple design principles that help create a calmer, more usable UI.</p>
+              <div class="meta">Nov 10, 2025 • Design</div>
+            </div>
+          </article>
+
+          <article class="post-card" data-title="A beginner's guide to Python" data-tags="python,programming">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800&q=60&auto=format&fit=crop" alt="Python post">
+            <div class="post-body">
+              <h3>A beginner's guide to Python</h3>
+              <p class="excerpt">Step-by-step introduction for new programmers: setup, key concepts, and next steps.</p>
+              <div class="meta">Oct 2, 2025 • Programming</div>
+            </div>
+          </article>
+
+          <article class="post-card" data-title="Minimal CSS grid patterns" data-tags="css,frontend">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=60&auto=format&fit=crop" alt="CSS post">
+            <div class="post-body">
+              <h3>Minimal CSS grid patterns</h3>
+              <p class="excerpt">Small, reusable grid layouts that solve common layout needs with minimal code.</p>
+              <div class="meta">Sep 20, 2025 • Frontend</div>
+            </div>
+          </article>
+
+          <article class="post-card" data-title="Productivity without burnout" data-tags="life,productivity">
+            <img src="https://images.unsplash.com/photo-1555529771-7d0b4a1a7c6f?w=800&q=60&auto=format&fit=crop" alt="Productivity post">
+            <div class="post-body">
+              <h3>Productivity without burnout</h3>
+              <p class="excerpt">Practical routines and boundaries that help you get work done without wearing out.</p>
+              <div class="meta">Aug 8, 2025 • Life</div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <aside class="sidebar">
+        <div class="card about">
+          <h3>About</h3>
+          <p>I'm a writer and developer exploring design systems, performance, and better habits for teams and makers.</p>
+        </div>
+        <div class="card categories">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="#">Design</a></li>
+            <li><a href="#">Programming</a></li>
+            <li><a href="#">Frontend</a></li>
+            <li><a href="#">Life</a></li>
+          </ul>
+        </div>
+        <div class="card recent">
+          <h4>Recent</h4>
+          <ul>
+            <li><a href="#">Designing for calm</a></li>
+            <li><a href="#">Minimal CSS grid patterns</a></li>
+            <li><a href="#">A beginner's guide to Python</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 MyBlog — Built with care.</p>
+      <nav class="foot-nav">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
